@@ -1,0 +1,24 @@
+site_name: リアル鬼ごっこ
+site_description: GPSで遊ぶ新感覚の鬼ごっこゲーム
+site_url: https://masucchi.github.io/keidoro-docs/
+
+theme:
+  name: material
+  language: ja
+  palette:
+    primary: red
+    accent: red
+  font:
+    text: Noto Sans JP
+  features:
+    - navigation.instant
+    - navigation.top
+
+nav:
+  - ホーム: index.md
+  - プライバシーポリシー: privacy-policy.md
+  - 利用規約: terms-of-service.md
+
+markdown_extensions:
+  - admonition
+  - tables
